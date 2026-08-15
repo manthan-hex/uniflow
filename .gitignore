@@ -45,3 +45,7 @@ yarn-error.log*
 .env*.local
 *.pem
 *.key
+
+# Helpbooks
+*helpbook.md
+
